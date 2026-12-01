@@ -22,9 +22,6 @@ import { RouterView, useRouter, useRoute } from "vue-router"
 import { usePageHead } from "~/composables/head"
 import { useI18n } from "~/composables/i18n"
 import IconWebsocket from "~icons/hopp/websocket"
-import IconSocketio from "~icons/hopp/socketio"
-import IconMqtt from "~icons/hopp/mqtt"
-import IconSse from "~icons/lucide/satellite-dish"
 
 const t = useI18n()
 const router = useRouter()
@@ -35,21 +32,6 @@ const REALTIME_NAVIGATION = [
     target: "websocket",
     title: t("tab.websocket"),
     icon: IconWebsocket,
-  },
-  {
-    target: "sse",
-    title: t("tab.sse"),
-    icon: IconSse,
-  },
-  {
-    target: "socketio",
-    title: t("tab.socketio"),
-    icon: IconSocketio,
-  },
-  {
-    target: "mqtt",
-    title: t("tab.mqtt"),
-    icon: IconMqtt,
   },
 ] as const
 
